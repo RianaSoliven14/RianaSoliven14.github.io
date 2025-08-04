@@ -1,7 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global CO2 Emissions: A Data Story</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
 <body>
-<h1>Hello World</h1>
-<p>I'm hosted with GitHub Pages.</p>
+    <div class="container">
+        <h1>Global CO2 Emissions: Understanding Our Climate Impact</h1>
+        
+        <div class="navigation">
+            <button id="prev-btn" onclick="previousScene()">Previous</button>
+            <span id="scene-counter">Scene 1 of 3</span>
+            <button id="next-btn" onclick="nextScene()">Next</button>
+        </div>
+        
+        <div id="scene1" class="scene active">
+            <h2>Global CO2 Emissions Over Time</h2>
+            <div class="chart-container">
+                <div id="chart1"></div>
+            </div>
+            <div class="annotation">
+                <p><strong>Key Insight:</strong> Global CO2 emissions have increased dramatically over the past decades, showing the urgent need for climate action worldwide. <em>Hover over the line to see specific years and values.</em></p>
+            </div>
+        </div>
+        
+        <div id="scene2" class="scene">
+            <h2>Top CO2 Emitting Countries</h2>
+            <div class="controls">
+                <button id="total-btn" class="active" onclick="toggleView('total')">Total Emissions</button>
+                <button id="percapita-btn" onclick="toggleView('percapita')">Per Capita</button>
+            </div>
+            <div class="chart-container">
+                <div id="chart2"></div>
+            </div>
+            <div class="annotation">
+                <p><strong>Key Insight:</strong> Total emissions show which countries contribute most globally, while per capita reveals which populations have the highest individual carbon footprints.</p>
+            </div>
+        </div>
+        
+        <div id="scene3" class="scene">
+            <h2>Emission Trends by Country</h2>
+            <div id="legend"></div>
+            <div class="chart-container">
+                <div id="chart3"></div>
+            </div>
+            <div class="annotation">
+                <p><strong>Key Insight:</strong> Different countries show varying emission patterns over time. Click on country names in the legend above to show or hide specific trends. <em>Hover over any line to see detailed values for specific years.</em></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="tooltip" class="tooltip"></div>
+
+    <script src="viz.js"></script>
 </body>
 </html>
