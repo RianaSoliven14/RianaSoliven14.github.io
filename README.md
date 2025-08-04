@@ -1,0 +1,1 @@
+An interactive narrative visualization exploring global CO2 emissions patterns using D3.js. This project tells the story of climate responsibility through three complementary perspectives: global trends over time, country-level comparisons with total vs. per capita views, and detailed temporal analysis of top emitting nations.
